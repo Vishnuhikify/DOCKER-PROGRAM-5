@@ -1,0 +1,15 @@
+docker build -t hello-1bg24cs183:1.0 .
+
+docker images
+
+docker run -d --name cia-docker-container -p 8081:8080 hello-1bg24cs183:1.0
+docker ps
+
+http://localhost:8081
+
+
+docker stop cia-docker-container
+
+docker rm cia-docker-container
+
+docker ps
